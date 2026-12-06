@@ -1,0 +1,24 @@
+.head {
+    display: grid;
+    grid-template-columns: repeat(5, 120px);
+    gap: 40px;
+    justify-content: center;
+    color: olivedrab;
+    text-align: center;
+}
+
+.center{
+    padding: 20px;
+    text-align: center;
+    color: lime;
+}
+
+.oneElement{
+    text-decoration: none;
+    border-bottom: 2px solid olivedrab; 
+    transition: border-color 1.1s ease;
+}
+
+.oneElement:hover{
+    border-color: transparent;
+}

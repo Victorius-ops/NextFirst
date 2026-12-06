@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "title": "Изучить React",
+    "completed": false
+  },
+  {
+    "id": "2",
+    "title": "Разобраться с Next.js",
+    "completed": false
+  },
+  {
+    "id": "3",
+    "title": "Научиться работать с API",
+    "completed": false
+  },
+  {
+    "id": "92ef65af-e044-48dd-ae52-e9e218be2583",
+    "title": "Моя первая задача через POST",
+    "completed": false
+  },
+  {
+    "id": "0e3129b5-ce5c-4930-9cac-055d6c153ae4",
+    "title": "New Task",
+    "completed": false
+  }
+]

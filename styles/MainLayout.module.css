@@ -1,0 +1,10 @@
+.primaryPage{
+    background-color: whitesmoke;
+}
+.mainFlex{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    padding: 20px;
+    gap: 10px;
+}
