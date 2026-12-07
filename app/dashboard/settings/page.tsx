@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect, useMemo } from 'react';
-
 interface ValuteItem {
   CharCode: string;
   Nominal: number;
