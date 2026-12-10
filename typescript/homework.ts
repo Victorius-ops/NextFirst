@@ -169,7 +169,7 @@ value: T[K]) : T[K] | undefined  {
 }
 console.log(updateProperty(user2, "age", 21))
 console.log(updateProperty(user2, "name", "Иван"))
-console.log(updateProperty(user2, "age", "21"))
+// console.log(updateProperty(user2, "age", "21"))
 
 
 type Task = {
